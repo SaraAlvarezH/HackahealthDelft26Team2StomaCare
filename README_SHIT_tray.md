@@ -1,4 +1,4 @@
-# SHIT Tray: Manufacturing and Assembly Guide
+# Hackahealth Delft 2026 Stoma Care: Manufacturing and Assembly Guide
 
 **Challenger:** Max
 
